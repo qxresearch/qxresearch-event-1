@@ -46,8 +46,10 @@ class Paint(object):
         self.activate_button(self.brush_button)
 
     def choose_color(self):
-        self.eraser_on = False
-        self.color = askcolor(color=self.color)[1]
+        selected_color = askcolor(color=self.color)[1]
+        if selected_color is not None:
+            self.eraser_on = False
+            self.color = selected_color
 
     def use_eraser(self):
         self.activate_button(self.eraser_button, eraser_mode=True)
@@ -61,7 +63,7 @@ class Paint(object):
     def paint(self, event):
         self.line_width = self.choose_size_button.get()
         paint_color = 'white' if self.eraser_on else self.color
-        if self.old_x and self.old_y:
+        if self.old_x is not None and self.old_y is not None:
             self.c.create_line(self.old_x, self.old_y, event.x, event.y, width=self.line_width, fill=paint_color, capstyle=ROUND, smooth=TRUE, splinesteps=36)
         self.old_x = event.x
         self.old_y = event.y
