@@ -26,7 +26,8 @@ About Us :
 
 qxresearch AI is a high-fidelity systems engineering hub tracking structural AI applications. Every walkthrough bridges rigorous core math into completely transparent, open-source code executions—built to advance clear structural understanding for researchers, developers, and AI engineers alike.
 
-For 1 to 1 Personalised training on Python (DSA,AI/ML) Contact : rohitmandal814566@gmail.com
+> **Note:** I am currently concluding active 1-on-1 training and consulting sessions ahead of starting full-time graduate studies (MS in Computer Science) in January 2027. For academic or research collaborations, feel free to reach out at `rohitmandal814566@gmail.com`.
+
 
 <br>
 <br>
